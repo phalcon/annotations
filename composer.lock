@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fa7aebb6ab48ae1fe5d522624bcd84f3",
+    "content-hash": "39193dab4649b690a7fab59316670ad0",
     "packages": [
         {
             "name": "phalcon/traits",
@@ -5673,5 +5673,8 @@
         "ext-mbstring": "*"
     },
     "platform-dev": {},
+    "platform-overrides": {
+        "php": "8.1.99"
+    },
     "plugin-api-version": "2.11.0"
 }
