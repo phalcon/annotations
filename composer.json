@@ -47,7 +47,7 @@
         "pds/composer-script-names": "^1.0",
         "pds/skeleton": "^1.0",
         "phalcon/code-quality": "^1.0",
-        "phalcon/talon": "^1.0.0",
+        "phalcon/talon": "^2.0.0",
         "phpstan/phpstan": "^2.0",
         "phpunit/phpunit": "^10.5",
         "squizlabs/php_codesniffer": "^4.0"
